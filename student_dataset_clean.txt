@@ -1,0 +1,27 @@
+Dataset Columns Description
+Student_ID
+Sex
+Major
+Student’s major (CS, IT, CE)
+Course_ID
+Course code (e.g., CSCxxxx, CITxxxx, CENxxxx)
+Attendance
+Attendance percentage (0–100%)
+Participation
+Class participation score (0–10)
+
+Homework Scores (Each out of 2.5)
+HW1, HW2, HW3, HW4
+
+Quiz Scores (Each out of 2.5)
+Q1, Q2, Q3, Q4
+
+Mid Exams
+First midterm exam (out of 15)
+Second midterm exam (out of 15)
+
+Project
+Course project score (out of 10)
+
+Final Exam
+Final exam score (out of 40)
